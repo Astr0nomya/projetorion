@@ -1,0 +1,155 @@
+
+
+h1 { 
+	font-family: "PathwayExtremeRegular";
+   font-weight: normal;
+   font-style: normal;
+   
+ }
+
+h2 {
+	font-family: "PathwayExtremeRegular";
+   font-weight: normal;
+   font-style: normal;
+   margin-left:50px;
+   margin-top: 50px;
+
+ }
+
+h3 {
+	font-family: "PathwayExtremeRegular";
+   font-weight: normal;
+   font-style: normal;
+   margin-left:100px;
+
+ }
+
+h4 {
+font-family: "PathwayExtremeRegular";
+   font-weight: normal;
+   font-style: normal;
+      margin-left:110px;
+
+
+}
+
+header {
+  background-color: #f1f1f1;
+  padding: 10px;
+  text-align: center;
+}
+
+p {
+	margin-left:100px;
+	margin-right: 100px;
+	text-align:justify;
+   line-height:1.5;
+
+   font-family: 'AardvarkFixedRegular';
+   font-weight: normal;
+   font-style: normal;
+}
+
+a{
+	color:#000000;
+	text-decoration:none;
+}
+
+a:hover {
+	text-decoration:none;
+	color:#ffffff;
+}
+
+.bleu {
+	color:#000000;
+	transform: scaleX(-1);
+  display: inline-block;
+}
+
+.bleu:hover {
+	color:#0040ff;
+	transform: scaleX(1);
+  display: inline-block;
+}
+
+.bleu.retourner {
+	color:#0040ff;
+	transform: scaleX(1);
+  display: inline-block;
+}
+
+.black {
+	color:#ffffff;
+}
+.black:hover {
+	color:#0040ff
+}
+
+.black.visible {
+	color:#000000;
+}
+
+.hide-text{
+	background-color:#000000;
+	color:#000000;
+}
+
+.hide-text:hover {
+	background-color:#ffffff;
+	color:#0040ff;
+}
+
+.hide-text.visible {
+	background-color:#ffffff;
+	color:#0040ff;
+}
+
+ul {
+  list-style-type: none;
+  
+}
+
+ul li {
+	float: left;
+	margin-left: 350px;
+ 	margin-bottom:50px;
+}
+
+
+ul li a {
+  color:#000000;
+  text-decoration: none;
+
+ 	font-family: 'AardvarkFixedRegular';
+   font-weight: normal;
+   font-style: normal;
+}
+
+ul li a:hover {
+ color:#ffffff;
+}
+
+.italic {
+	font-style: italic;
+}
+
+.flou {
+	filter: blur(5px);
+	color:#0040ff;
+	text-shadow:0 0 5px #0040ff;
+
+}
+
+.flou:hover {
+	filter:blur(0px);
+		text-shadow:0 0 5px #0040ff;
+
+}
+
+.flou.visible {
+	filter:blur(0px);
+	color:#000000;
+	text-shadow:none;
+}
+	
+
